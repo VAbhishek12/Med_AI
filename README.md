@@ -1,3 +1,5 @@
+![Med AI](assets/banner.svg)
+
 # Med AI: Medical Image Analysis
 
 A Streamlit app that analyses an uploaded medical image with Google Gemini and returns a structured, readable report.
